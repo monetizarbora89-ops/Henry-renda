@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ganhe Dinheiro MAJUFREITAS</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+width:500px;
+height:500px;
+background:radial-gradient(circle,rgba(0,255,170,0.10),transparent 70%);
+top:-200px;
+right:-200px;
+z-index:-1;
+}
+
+body::after{
+content:'';
+position:fixed;
+width:450px;
+height:450px;
+background:radial-gradient(circle,rgba(0,140,255,0.10),transparent 70%);
+bottom:-200px;
+left:-200px;
+z-index:-1;
+}
+
+.container{
+width:90%;
+max-width:1150px;
+margin:auto;
+}
+
+header{
+min-height:88vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:60px 0;
+}
+
+.badge{
+display:inline-block;
+padding:10px 20px;
+border-radius:999px;
+background:rgba(255,255,255,0.04);
+border:1px solid rgba(255,255,255,0.08);
+color:#00ffaa;
+font-size:13px;
+margin-bottom:22px;
+backdrop-filter:blur(10px);
+}
+
+h1{
+font-size:4rem;
+line-height:1.1;
+font-weight:800;
+margin-bottom:22px;
+background:linear-gradient(90deg,#fff,#00ffaa);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero-text{
+max-width:780px;
+margin:auto;
+font-size:1.05rem;
+line-height:1.8;
+color:#c8c8c8;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:16px;
+margin-top:35px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:16px 30px;
+border-radius:16px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+font-size:15px;
+}
+
+.btn-primary{
+background:linear-gradient(135deg,#00ffaa,#00c3ff);
+color:#051018;
+box-shadow:0 10px 35px rgba(0,255,170,0.20);
+}
+
+.btn-primary:hover{
+transform:translateY(-4px);
+}
+
+.btn-secondary{
+border:1px solid rgba(255,255,255,0.10);
+background:rgba(255,255,255,0.04);
+color:white;
+backdrop-filter:blur(10px);
+}
+
+.btn-secondary:hover{
+background:rgba(255,255,255,0.08);
+}
+
+section{
+padding:50px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:35px;
+}
+
+.section-title h2{
+font-size:2.2rem;
+margin-bottom:10px;
+}
+
+.section-title p{
+max-width:700px;
+margin:auto;
+line-height:1.7;
+color:#bdbdbd;
+font-size:15px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:18px;
+}
+
+.card{
+background:rgba(255,255,255,0.04);
+border:1px solid rgba(255,255,255,0.06);
+border-radius:22px;
+padding:26px;
+transition:0.3s;
+backdrop-filter:blur(10px);
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:rgba(0,255,170,0.35);
+box-shadow:0 10px 35px rgba(0,255,170,0.08);
+}
+
+.card h3{
+font-size:1.08rem;
+margin-bottom:10px;
+}
+
+.card p{
+font-size:14px;
+line-height:1.7;
+color:#d0d0d0;
+}
+
+.earnings{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:18px;
+}
+
+.earning{
+padding:35px 20px;
+border-radius:22px;
+background:linear-gradient(135deg,rgba(0,255,170,0.07),rgba(0,140,255,0.07));
+border:1px solid rgba(255,255,255,0.06);
+text-align:center;
+}
+
+.earning h3{
+font-size:2.3rem;
+color:#00ffaa;
+margin-bottom:8px;
+}
+
+.earning p{
+font-size:14px;
+color:#d0d0d0;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:14px;
+}
+
+.feature{
+padding:18px;
+border-radius:18px;
+background:rgba(255,255,255,0.03);
+border:1px solid rgba(255,255,255,0.05);
+text-align:center;
+font-size:14px;
+transition:0.3s;
+}
+
+.feature:hover{
+transform:translateY(-4px);
+border-color:rgba(0,255,170,0.30);
+}
+
+.cta{
+padding:65px 25px;
+text-align:center;
+margin-top:10px;
+background:linear-gradient(135deg,rgba(0,255,170,0.06),rgba(0,140,255,0.06));
+border-top:1px solid rgba(255,255,255,0.05);
+border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.cta h2{
+font-size:2.5rem;
+margin-bottom:15px;
+}
+
+.cta p{
+max-width:720px;
+margin:auto;
+line-height:1.8;
+color:#d0d0d0;
+font-size:15px;
+margin-bottom:30px;
+}
+
+footer{
+padding:28px 20px;
+text-align:center;
+font-size:13px;
+color:#7f7f7f;
+}
+
+.whatsapp{
+position:fixed;
+bottom:22px;
+right:22px;
+background:#25d366;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+font-size:14px;
+font-weight:700;
+color:white;
+box-shadow:0 10px 30px rgba(37,211,102,0.35);
+transition:0.3s;
+z-index:999;
+}
+
+.whatsapp:hover{
+transform:scale(1.08);
+}
+
+@media(max-width:768px){
+header{
+min-height:auto;
+padding:80px 0 50px;
+}
+
+h1{
+font-size:2.5rem;
+}
+
+.hero-text{
+font-size:0.96rem;
+}
+
+.section-title h2{
+font-size:1.9rem;
+}
+
+.cta h2{
+font-size:2rem;
+}
+
+.btn{
+width:100%;
+max-width:320px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<div class="badge">RENDA ONLINE • CREDITOS ILIMITADOS</div>
+<h1>Ganhe Dinheiro Sem Sair de Casa</h1>
+<p class="hero-text">
+Capte clientes diretamente no seu WhatsApp e construa uma renda mensal recorrente. Sem estoque, sem experiencia e com liberdade para crescer no seu ritmo.
+</p>
+<div class="buttons">
+<a href="https://api.whatsapp.com/send?phone=5582987692354&text=Opa%2C%20quero%20saber%20mais%20sobre%20o%20painel%2C%20e%20testar%20o%20app%20na%20pr%C3%A1tica%20assim%20que%20poss%C3%ADvel%21" class="btn btn-primary" target="_blank">Falar no WhatsApp</a>
+<a href="#funciona" class="btn btn-secondary">Como Funciona</a>
+</div>
+</div>
+</header>
+
+<section id="funciona">
+<div class="container">
+<div class="section-title">
+<h2>Como Funciona</h2>
+<p>
+Voce divulga o que esta em alta e recebe interessados diretamente no seu WhatsApp. Quanto mais clientes captar, maior sera sua renda mensal recorrente. Os creditos sao ilimitados e voce gerencia tudo de forma simples.
+</p>
+</div>
+
+<div class="grid">
+<div class="card">
+<h3>Renda Recorrente</h3>
+<p>A maioria dos clientes renova mensalmente, o que acumula e aumenta os seus ganhos de forma constante.</p>
+</div>
+
+<div class="card">
+<h3>Sem Experiencia</h3>
+<p>O painel e totalmente intuitivo, rapido e pratico. Voce consegue criar um acesso para o seu cliente com apenas 1 clique.</p>
+</div>
+
+<div class="card">
+<h3>Creditos Ilimitados</h3>
+<p>Gere acessos sem barreiras ou bloqueios e tenha total liberdade para escalar a sua carteira de clientes.</p>
+</div>
+
+<div class="card">
+<h3>Painel Organizado</h3>
+<p>Gerencie todos os seus clientes ativos, vencimentos e acessos com total praticidade em um unico lugar.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-title">
+<h2>Beneficios Para Seus Clientes</h2>
+<p>Alem de gerar lucros para voce, os seus clientes contam com uma estrutura premium com diversas vantagens.</p>
+</div>
+
+<div class="grid">
+<div class="card">
+<h3>Mais de 7 Apps Parceiros</h3>
+<p>Os aplicativos variam conforme o aparelho do cliente para garantir sempre o melhor desempenho e estabilidade.</p>
+</div>
+
+<div class="card">
+<h3>Total Compatibilidade</h3>
+<p>Disponivel para sistemas Android, iOS (iPhone), Smart TVs, TV Box, computadores e diversos outros dispositivos.</p>
+</div>
+
+<div class="card">
+<h3>Conteudo Atualizado</h3>
+<p>Acesso completo a filmes, series, canais de futebol, desenhos, lutas, jornais e coberturas de eventos exclusivos.</p>
+</div>
+
+<div class="card">
+<h3>Economia Real</h3>
+<p>Seu cliente centraliza o entretenimento em um unico lugar, poupando gastos com multiplas assinaturas separadas.</p>
+</div>
+
+<div class="card">
+<h3>Acesso Simplificado</h3>
+<p>Uma experiencia fluida e direta para aproveitar os conteudos de maneira pratica no aparelho que preferir.</p>
+</div>
+
+<div class="card">
+<h3>Suporte Dedicado</h3>
+<p>Atendimento humanizado preparado para sanar duvidas e oferecer total auxilio sempre que necessario.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-title">
+<h2>Exemplos de Ganhos</h2>
+<p>Seus resultados financeiros serao proporcionais a sua dedicacao e constancia nas divulgacoes.</p>
+</div>
+
+<div class="earnings">
+<div class="earning">
+<h3>50</h3>
+<p>Clientes • Cerca de R$ 1.000 / mes</p>
+</div>
+<div class="earning">
+<h3>100</h3>
+<p>Clientes • Cerca de R$ 2.000 / mes</p>
+</div>
+<div class="earning">
+<h3>500</h3>
+<p>Clientes • R$ 10.000 a R$ 20.000 / mes</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-title">
+<h2>Nichos Disponiveis</h2>
+<p>Voce pode focar em divulgar todos os segmentos ou escolher apenas os seus favoritos.</p>
+</div>
+
+<div class="features">
+<div class="feature">Filmes</div>
+<div class="feature">Series</div>
+<div class="feature">Novelas</div>
+<div class="feature">Desenhos</div>
+<div class="feature">Futebol</div>
+<div class="feature">UFC</div>
+<div class="feature">Boxe</div>
+<div class="feature">Formula 1</div>
+<div class="feature">Eventos Exclusivos</div>
+<div class="feature">Jornais</div>
+<div class="feature">Canais</div>
+<div class="feature">Entretenimento</div>
+</div>
+</div>
+</section>
+
+<section class="cta">
+<div class="container">
+<h2>Dispense Curiosos</h2>
+<p>
+Existe uma demanda gigante ao seu redor — amigos, conhecidos e milhares de pessoas na internet buscando uma solucao pratica e acessivel de entretenimento. A proposta e direta: conectar esse publico a uma plataforma moderna e faturar com isso.
+</p>
+
+<a href="https://api.whatsapp.com/send?phone=5582987692354&text=Opa%2C%20quero%20saber%20mais%20sobre%20o%20painel%2C%20e%20testar%20o%20app%20na%20pr%C3%A1tica%20assim%20que%20poss%C3%ADvel%21" class="btn btn-primary" target="_blank">Entrar Agora</a>
+</div>
+</section>
+
+<footer>
+© 2026 • Todos os direitos reservados
+</footer>
+
+<a href="https://api.whatsapp.com/send?phone=5582987692354&text=Opa%2C%20quero%20saber%20mais%20sobre%20o%20painel%2C%20e%20testar%20o%20app%20na%20pr%C3%A1tica%20assim%20que%20poss%C3%ADvel%21" class="whatsapp" target="_blank">
+WhatsApp
+</a>
+
+</body>
+</html>
